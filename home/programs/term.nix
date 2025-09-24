@@ -66,14 +66,12 @@ in
       functions = {
         hm-switch = ''
           pushd ~/dotfiles
-          set arg ".#$argv"
-          home-manager switch --flake $arg
+          home-manager switch --flake .
           popd
         '';
         os-switch = ''
           pushd ~/dotfiles
-          set arg ".#$argv"
-          sudo nixos-rebuild switch --flake $arg
+          sudo nixos-rebuild switch --flake .
           popd
         '';
       };
@@ -86,8 +84,8 @@ in
       enable = true;
       difftastic.enable = true;
       difftastic.background = "dark";
-      userName = "Patrick Oberholzer";
-      userEmail = "patrickoberholzer08@gmail.com";
+      userName = "David Watts";
+      userEmail = "dtwatts117@gmail.com";
     };
     direnv.enable = true;
     starship = {

@@ -58,7 +58,7 @@ in
       kvm.members = [ "david" ];
       adbusers.members = [ "david" ];
     };
-    users.patrick = {
+    users.david = {
       isNormalUser = true;
       description = "David Watts";
       extraGroups = [ "networkmanager" "wheel" ];
@@ -86,7 +86,7 @@ in
   nix.settings = {
     # enable flakes
     experimental-features = [ "nix-command" "flakes" ];
-    allowed-users = [ "patrick" ];
+    allowed-users = [ "david" ];
   };
   networking = {
     hostName = "david-laptop";
